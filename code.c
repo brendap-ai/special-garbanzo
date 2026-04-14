@@ -10,7 +10,7 @@ int main()
   scanf("%f",&altura);
 
   area=base*altura/2;
-  printf("Area: %.2f",area);
+  printf("Area: %.2f \n",area);
 
   system("pause");
   return 0;
